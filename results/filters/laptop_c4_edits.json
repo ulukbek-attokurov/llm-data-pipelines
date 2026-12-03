@@ -1,0 +1,28 @@
+{
+ "False": {
+  "kept": 4994,
+  "edited": 105,
+  "chars_removed_pct": 0.0239,
+  "fineweb_verdict_flips": 4,
+  "example": [
+   "<urn:uuid:b44e7bea-45f0-4b9e-9187-e44ad7c70892>",
+   "True",
+   "(False, 'char_dup_ratio')",
+   8723,
+   8698
+  ]
+ },
+ "True": {
+  "kept": 4740,
+  "edited": 4036,
+  "chars_removed_pct": 17.7787,
+  "fineweb_verdict_flips": 18,
+  "example": [
+   "<urn:uuid:9d906c38-8304-413e-95f2-fa363a9fe708>",
+   "True",
+   "(False, 'char_dup_ratio')",
+   8027,
+   3713
+  ]
+ }
+}

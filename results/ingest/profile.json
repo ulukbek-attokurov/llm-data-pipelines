@@ -1,0 +1,366 @@
+{
+ "glob": "/data/k1/sample/10BT/*.parquet",
+ "duckdb": "2.0.0",
+ "columns": [
+  "text",
+  "id",
+  "dump",
+  "url",
+  "file_path",
+  "language",
+  "language_score",
+  "token_count",
+  "score",
+  "int_score"
+ ],
+ "rows": 3661000,
+ "text_chars_total": 17272149243,
+ "text_chars_quantiles": {
+  "p1": 470.0,
+  "p10": 973.0,
+  "p50": 2930.0,
+  "p90": 8910.0,
+  "p99": 34838.0,
+  "min": 174.0,
+  "max": 640136.0
+ },
+ "token_count_total": 3758074759,
+ "token_count_quantiles": {
+  "p1": 105.0,
+  "p10": 211.0,
+  "p50": 628.0,
+  "p90": 1934.0,
+  "p99": 7760.0
+ },
+ "language_score_quantiles": {
+  "p1": 0.7631691757860743,
+  "p10": 0.8919460351741865,
+  "p50": 0.9459791227568745,
+  "p90": 0.972902862543697,
+  "p99": 0.9871762417536788
+ },
+ "score_quantiles": {
+  "p1": 2.515625,
+  "p10": 2.5747125577605674,
+  "p50": 2.9110876583257994,
+  "p90": 3.588376251698906,
+  "p99": 4.140401280066031
+ },
+ "nulls": {
+  "text": 0,
+  "id": 0,
+  "dump": 0,
+  "url": 0,
+  "file_path": 0,
+  "language": 0,
+  "language_score": 0,
+  "token_count": 0,
+  "score": 0,
+  "int_score": 0
+ },
+ "int_score": [
+  {
+   "value": 3,
+   "n": 3172767
+  },
+  {
+   "value": 4,
+   "n": 485433
+  },
+  {
+   "value": 5,
+   "n": 2800
+  }
+ ],
+ "language_score_hist": [
+  {
+   "bin": 0.65,
+   "n": 10939
+  },
+  {
+   "bin": 0.7,
+   "n": 18357
+  },
+  {
+   "bin": 0.75,
+   "n": 35672
+  },
+  {
+   "bin": 0.8,
+   "n": 84740
+  },
+  {
+   "bin": 0.85,
+   "n": 300840
+  },
+  {
+   "bin": 0.9,
+   "n": 1608723
+  },
+  {
+   "bin": 0.95,
+   "n": 1601729
+  }
+ ],
+ "dumps": [
+  {
+   "dump": "CC-MAIN-2013-20",
+   "n": 81578
+  },
+  {
+   "dump": "CC-MAIN-2013-48",
+   "n": 79968
+  },
+  {
+   "dump": "CC-MAIN-2014-10",
+   "n": 81536
+  },
+  {
+   "dump": "CC-MAIN-2014-15",
+   "n": 77028
+  },
+  {
+   "dump": "CC-MAIN-2014-23",
+   "n": 87060
+  },
+  {
+   "dump": "CC-MAIN-2014-35",
+   "n": 82515
+  },
+  {
+   "dump": "CC-MAIN-2014-41",
+   "n": 84900
+  },
+  {
+   "dump": "CC-MAIN-2014-42",
+   "n": 79212
+  },
+  {
+   "dump": "CC-MAIN-2014-49",
+   "n": 69485
+  },
+  {
+   "dump": "CC-MAIN-2014-52",
+   "n": 83235
+  },
+  {
+   "dump": "CC-MAIN-2015-06",
+   "n": 76748
+  },
+  {
+   "dump": "CC-MAIN-2015-11",
+   "n": 27725
+  },
+  {
+   "dump": "CC-MAIN-2017-26",
+   "n": 81575
+  },
+  {
+   "dump": "CC-MAIN-2017-30",
+   "n": 98831
+  },
+  {
+   "dump": "CC-MAIN-2017-34",
+   "n": 105095
+  },
+  {
+   "dump": "CC-MAIN-2017-39",
+   "n": 98091
+  },
+  {
+   "dump": "CC-MAIN-2017-43",
+   "n": 114300
+  },
+  {
+   "dump": "CC-MAIN-2017-47",
+   "n": 100651
+  },
+  {
+   "dump": "CC-MAIN-2017-51",
+   "n": 92798
+  },
+  {
+   "dump": "CC-MAIN-2018-05",
+   "n": 108338
+  },
+  {
+   "dump": "CC-MAIN-2018-09",
+   "n": 109038
+  },
+  {
+   "dump": "CC-MAIN-2018-13",
+   "n": 102822
+  },
+  {
+   "dump": "CC-MAIN-2018-17",
+   "n": 19776
+  },
+  {
+   "dump": "CC-MAIN-2020-05",
+   "n": 86359
+  },
+  {
+   "dump": "CC-MAIN-2020-10",
+   "n": 86184
+  },
+  {
+   "dump": "CC-MAIN-2020-16",
+   "n": 110582
+  },
+  {
+   "dump": "CC-MAIN-2020-24",
+   "n": 92656
+  },
+  {
+   "dump": "CC-MAIN-2020-29",
+   "n": 118635
+  },
+  {
+   "dump": "CC-MAIN-2020-34",
+   "n": 91577
+  },
+  {
+   "dump": "CC-MAIN-2020-40",
+   "n": 128981
+  },
+  {
+   "dump": "CC-MAIN-2020-45",
+   "n": 98652
+  },
+  {
+   "dump": "CC-MAIN-2020-50",
+   "n": 97149
+  },
+  {
+   "dump": "CC-MAIN-2021-04",
+   "n": 70616
+  },
+  {
+   "dump": "CC-MAIN-2023-14",
+   "n": 117071
+  },
+  {
+   "dump": "CC-MAIN-2023-23",
+   "n": 155688
+  },
+  {
+   "dump": "CC-MAIN-2023-40",
+   "n": 175826
+  },
+  {
+   "dump": "CC-MAIN-2023-50",
+   "n": 169885
+  },
+  {
+   "dump": "CC-MAIN-2024-10",
+   "n": 118834
+  }
+ ],
+ "domains": {
+  "distinct": 1092924,
+  "top10_share": 0.023476099426386232,
+  "top100_share": 0.07461458617863971,
+  "top20": [
+   {
+    "host": "en.wikipedia.org",
+    "n": 25065
+   },
+   {
+    "host": "reference.com",
+    "n": 9721
+   },
+   {
+    "host": "britannica.com",
+    "n": 9139
+   },
+   {
+    "host": "enotes.com",
+    "n": 9015
+   },
+   {
+    "host": "phys.org",
+    "n": 6774
+   },
+   {
+    "host": "teacherspayteachers.com",
+    "n": 5515
+   },
+   {
+    "host": "newscientist.com",
+    "n": 5509
+   },
+   {
+    "host": "sciencedaily.com",
+    "n": 5367
+   },
+   {
+    "host": "redorbit.com",
+    "n": 4970
+   },
+   {
+    "host": "eurekalert.org",
+    "n": 4871
+   },
+   {
+    "host": "bookrags.com",
+    "n": 4706
+   },
+   {
+    "host": "slideplayer.com",
+    "n": 4526
+   },
+   {
+    "host": "en.wikisource.org",
+    "n": 4298
+   },
+   {
+    "host": "oxforddictionaries.com",
+    "n": 4052
+   },
+   {
+    "host": "simple.wikipedia.org",
+    "n": 3418
+   },
+   {
+    "host": "theguardian.com",
+    "n": 3307
+   },
+   {
+    "host": "factmonster.com",
+    "n": 3214
+   },
+   {
+    "host": "everything2.com",
+    "n": 3191
+   },
+   {
+    "host": "gardenguides.com",
+    "n": 3174
+   },
+   {
+    "host": "livescience.com",
+    "n": 2996
+   }
+  ]
+ },
+ "duplicates": {
+  "url_distinct_exact": 3611480,
+  "url_distinct_hll": 3406374,
+  "url_dup_rows": 49520,
+  "id_distinct_exact": 3661000,
+  "id_distinct_hll": 3659727,
+  "hll_rel_error_url": 0.05679
+ },
+ "query_s": {
+  "schema": 0.04,
+  "sizes": 78.447,
+  "nulls": 3.195,
+  "int_score": 0.111,
+  "language_hist": 0.13,
+  "dumps": 0.101,
+  "hosts": 0.541,
+  "top20": 0.005,
+  "host_shares": 0.026,
+  "duplicates": 0.806
+ }
+}

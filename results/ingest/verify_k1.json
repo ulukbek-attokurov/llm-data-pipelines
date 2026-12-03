@@ -1,0 +1,5 @@
+{"path": "/data/k1/sample/10BT/000_00000.parquet", "bytes": 2152819114, "size_ok": true, "parquet_ok": true, "rows": 726000, "row_groups": 726, "error": null}
+{"path": "/data/k1/sample/10BT/001_00000.parquet", "bytes": 2152222432, "size_ok": true, "parquet_ok": true, "rows": 729000, "row_groups": 729, "error": null}
+{"path": "/data/k1/sample/10BT/002_00000.parquet", "bytes": 2151796315, "size_ok": true, "parquet_ok": true, "rows": 727000, "row_groups": 727, "error": null}
+{"path": "/data/k1/sample/10BT/003_00000.parquet", "bytes": 2152437524, "size_ok": true, "parquet_ok": true, "rows": 734000, "row_groups": 734, "error": null}
+{"path": "/data/k1/sample/10BT/004_00000.parquet", "bytes": 2152338550, "size_ok": true, "parquet_ok": true, "rows": 745000, "row_groups": 745, "error": null}

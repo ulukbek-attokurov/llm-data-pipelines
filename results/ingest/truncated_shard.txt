@@ -1,0 +1,8 @@
+== truncate + set mtime back
+{"truncated": "/data/k4/sample/10BT/005_00000.parquet", "kept_bytes": 104857600}
+== download again (library)
+{"concurrency": 1, "n_files": 1, "bytes": 104857600, "wall_s": 0.02, "mb_per_s": 6338.6, "all_size_ok": false, "files": [{"path": "sample/10BT/005_00000.parquet", "bytes": 104857600, "s": 0.0, "mb_per_s": null, "size_ok": false, "cached": true}]}
+== verify (ours)
+{"path": "/data/k4/sample/10BT/005_00000.parquet", "bytes": 104857600, "size_ok": false, "parquet_ok": false, "rows": null, "row_groups": null, "error": "ValueError: magic bytes missing (head=b'PAR1', tail=b'\\x0cstr')"}
+== duckdb on the set
+_duckdb.InvalidInputException: Invalid Input Error: No magic bytes found at end of file '/data/k4/sample/10BT/005_00000.parquet'
